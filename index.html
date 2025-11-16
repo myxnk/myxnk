@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MYKNXX</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+      color: #111;
+    }
+    header {
+      background: #111;
+      color: #fff;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 28px;
+      font-weight: bold;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin-left: 20px;
+      font-size: 15px;
+    }
+    .hero {
+      padding: 80px 40px;
+      text-align: center;
+      background: linear-gradient(135deg, #4f46e5, #06b6d4);
+      color: white;
+    }
+    .hero h2 {
+      font-size: 42px;
+      margin-bottom: 15px;
+    }
+    .hero p {
+      font-size: 18px;
+      max-width: 650px;
+      margin: 0 auto;
+    }
+    .section {
+      padding: 60px 40px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 14px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #111;
+      color: white;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>MYKNXX</h1>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Welcome to MYKNXX</h2>
+    <p>Your modern, clean, simple website — ready to use anywhere. No coding knowledge required.</p>
+  </section>
+
+  <section id="features" class="section">
+    <h2>Features</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Fast</h3>
+        <p>Loads instantly on any device with ultra-clean lightweight code.</p>
+      </div>
+      <div class="card">
+        <h3>Modern</h3>
+        <p>Professional layout suitable for personal brands, startups, or projects.</p>
+      </div>
+      <div class="card">
+        <h3>Customizable</h3>
+        <p>You can edit text, colors, sections easily using any editor.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <h2>About MYKNXX</h2>
+    <p>MYKNXX is created to be a simple, stylish, accessible website that works smoothly everywhere. Designed for students, creators, and professionals who want a clean presence online.</p>
+  </section>
+
+  <section id="contact" class="section">
+    <h2>Contact</h2>
+    <p>Email: support@myknxx.com (you can change it)</p>
+    <p>Phone: +91 9000000000</p>
+  </section>
+
+  <footer>
+    © 2025 MYKNXX. All rights reserved.
+  </footer>
+</body>
+</html>
